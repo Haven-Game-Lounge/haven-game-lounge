@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17101f">
+<title>Haven's Game Lounge</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #17101f;
+  color: #fff8ed;
+}
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #49364e;
+}
+.logo {
+  color: #e8c98b;
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+nav a {
+  color: #fff8ed;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 90px 20px 85px;
+  background: radial-gradient(ellipse at top, #54365e, #24172d 65%, #17101f);
+}
+.eyebrow {
+  color: #e8c98b;
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 8vw, 72px);
+  margin: 20px 0;
+  font-weight: normal;
+}
+.hero p {
+  max-width: 570px;
+  margin: 0 auto 30px;
+  color: #dfd1df;
+  line-height: 1.8;
+}
+.button {
+  display: inline-block;
+  background: #d7b675;
+  color: #211528;
+  padding: 15px 27px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+section {
+  padding: 65px 7%;
+  text-align: center;
+}
+h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+}
+.intro {
+  color: #c8b9c9;
+  line-height: 1.7;
+}
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+.game {
+  background: #281d31;
+  border: 1px solid #58445b;
+  border-radius: 16px;
+  padding: 28px 20px;
+}
+.game .symbol {
+  font-size: 38px;
+}
+.game h3 {
+  color: #e8c98b;
+}
+.game p {
+  color: #c8b9c9;
+  line-height: 1.6;
+}
+.status {
+  color: #e8c98b;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.how {
+  background: #21172a;
+}
+footer {
+  border-top: 1px solid #49364e;
+  padding: 28px 15px;
+  text-align: center;
+  color: #bbaabd;
+  font-size: 13px;
+}
+@media(max-width: 600px) {
+  header { flex-direction: column; gap: 17px; }
+  nav a { margin: 0 8px; }
+  .hero { padding: 65px 20px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HAVEN'S GAME LOUNGE</div>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Welcome to a world of play</div>
+    <h1>Let the Games Begin.</h1>
+    <p>
+      Step into Haven's Game Lounge, where fun, friendly
+      challenges, and exciting mini-games come together.
+      Your next favorite game is waiting.
+    </p>
+    <a class="button" href="#games">Explore the Games</a>
+  </section>
+
+  <section id="games">
+    <div class="eyebrow">Find Your Challenge</div>
+    <h2>Explore the Game Lounge</h2>
+    <p class="intro">
+      Three exciting game experiences are planned for our launch.
+    </p>
+
+    <div class="games">
+      <article class="game">
+        <div class="symbol">🧠</div>
+        <h3>Quick Trivia</h3>
+        <p>Test your knowledge with timed questions and challenges.</p>
+        <div class="status">Coming Soon</div>
+      </article>
+
+      <article class="game">
+        <div class="symbol">🔤</div>
+        <h3>Word Dash</h3>
+        <p>Race the clock to solve words and complete puzzles.</p>
+        <div class="status">Coming Soon</div>
+      </article>
+
+      <article class="game">
+        <div class="symbol">🧩</div>
+        <h3>Memory Match</h3>
+        <p>Challenge your memory and see how quickly you can match.</p>
+        <div class="status">Coming Soon</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="how" id="about">
+    <div class="eyebrow">Your Host, Haven</div>
+    <h2>A Lounge Made for Play</h2>
+    <p class="intro">
+      Discover new challenges, sharpen your skills,
+      and enjoy a welcoming gaming experience.
+      More exciting features are on the way.
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Haven's Game Lounge. All rights reserved.
+  <p>Game features and account services are under development.</p>
+</footer>
+
+</body>
+</html>
